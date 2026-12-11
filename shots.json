@@ -1,0 +1,6 @@
+[
+  { "name": "1-table.jpg", "query": "?shot=start&seed=7" },
+  { "name": "2-play.jpg", "query": "?shot=play&seed=7" },
+  { "name": "3-multiball.jpg", "query": "?shot=bonus&seed=7" },
+  { "name": "4-gameover.jpg", "query": "?shot=end&seed=7" }
+]
